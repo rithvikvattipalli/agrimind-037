@@ -1,4 +1,3 @@
-# agrimind-037
 # 🌾 AgriBuddy AI – Intelligent Smart Farming Assistant
 
 AgriBuddy AI is an AI-powered smart farming application designed to help farmers make better agricultural decisions using Artificial Intelligence, Machine Learning, and service-oriented technologies.
